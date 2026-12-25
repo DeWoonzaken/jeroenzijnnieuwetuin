@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tuinpost: het tuinplan</title>
+<style>
+:root{--bg:#f6f2ea;--kaart:#fffdf8;--tekst:#23211d;--zacht:#6b665c;--corten:#9b4a1c;--groen:#4f6b3a;--lijn:#e2dbcd;--aan:#7a6fc4}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#171614;--kaart:#211f1c;--tekst:#eeeae2;--zacht:#a8a294;--lijn:#3a3631;--corten:#d07a45;--groen:#9cbf7c}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tekst);font:16px/1.6 Georgia,serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 64px}
+header{background:#1d1d1d;color:#fff;padding:34px 16px 26px;border-bottom:4px solid #9b4a1c}
+header .wrap{padding-bottom:0}header h1{margin:0;font-size:38px;letter-spacing:.5px}header p{margin:6px 0 0;color:#d9b48c;font:15px Helvetica,Arial,sans-serif}
+nav{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font:600 13px Helvetica,Arial,sans-serif}nav a{color:#fff;text-decoration:none;opacity:.85}
+h2{font:600 13px Helvetica,Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:var(--corten);margin:48px 0 14px}
+.sub{color:var(--zacht);font:14px Helvetica,Arial,sans-serif}
+figure{margin:0 0 16px}figure img{width:100%;border-radius:8px;display:block}figcaption{font:13px Helvetica,Arial,sans-serif;color:var(--zacht);margin-top:6px}
+.plan{background:#faf7f0;border-radius:8px;padding:8px;overflow-x:auto}.plan img{width:100%;min-width:560px;display:block}
+.kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.kpi div{background:var(--kaart);border:1px solid var(--lijn);border-radius:8px;padding:12px}
+.kpi b{display:block;font:700 22px Helvetica,Arial,sans-serif}.kpi span{font:12px Helvetica,Arial,sans-serif;color:var(--zacht)}
+.raster{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.aanbod{display:flex;flex-direction:column;gap:4px;background:var(--kaart);border:1px solid var(--lijn);border-radius:8px;padding:14px;color:var(--tekst);text-decoration:none;font-family:Helvetica,Arial,sans-serif}
+.aanbod:hover{border-color:var(--corten)}.cat{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--corten)}.prijs{font-size:18px;font-weight:700;color:var(--corten)}
+.prijs s{font-size:13px;color:var(--zacht);font-weight:400}.prijs small{font-size:13px;color:var(--zacht);font-weight:400}.waarom{font-size:13px}.knop{margin-top:auto;font-size:13px;font-weight:700}
+.planten{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.plant{background:var(--kaart);border:1px solid var(--lijn);border-radius:8px;padding:16px}
+.plant .kop{display:flex;gap:10px;align-items:flex-start}.plant h3{margin:0;font-size:18px}.plant i{color:var(--zacht);font-size:13px}
+.aantal{margin-left:auto;font:700 14px Helvetica,Arial,sans-serif;background:var(--bg);border-radius:12px;padding:2px 9px}
+.stip{width:16px;height:16px;border-radius:50%;flex:none;margin-top:5px;background:var(--groen)}
+.stip[data-kleur*=wit]{background:#f1eee4;border:1px solid #bbb}.stip[data-kleur*=paars]{background:#6a4c9c}.stip[data-kleur*=blauw]{background:#7f8fd6}.stip[data-kleur*=stro]{background:#d2bd7e}
+.plant p{font-size:15px;margin:10px 0}.plant dl{display:grid;grid-template-columns:90px 1fr;gap:2px 8px;font:13px Helvetica,Arial,sans-serif;margin:0 0 10px}.plant dt{color:var(--zacht)}.plant dd{margin:0}
+.plant a{font:700 13px Helvetica,Arial,sans-serif;color:var(--corten)}
+.bloei{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin-top:10px}.bloei .m{font:10px Helvetica,Arial,sans-serif;text-align:center;padding:2px 0;border-radius:3px;background:var(--bg);color:var(--zacht)}
+.bloei .aan{background:var(--aan);color:#fff}
+table{width:100%;border-collapse:collapse;font:14px Helvetica,Arial,sans-serif}td{padding:7px 6px;border-bottom:1px solid var(--lijn);vertical-align:top}td.r{text-align:right;white-space:nowrap}
+tr.g td{font-weight:700;color:var(--groen);padding-top:16px}tr.tot td{font-weight:700;border-top:2px solid var(--tekst)}td a{color:var(--corten)}
+.kaart{background:var(--kaart);border:1px solid var(--lijn);border-radius:8px;padding:16px 18px}
+footer{font:12px Helvetica,Arial,sans-serif;color:var(--zacht);margin-top:48px}
+@media (max-width:700px){.kpi{grid-template-columns:1fr 1fr}header h1{font-size:30px}}
+</style></head><body>
+<header><div class="wrap"><h1>Tuinpost</h1><p>Het plan voor een jaren-30-achtertuin van 580 x 900 cm, modern en natuurlijk</p>
+<nav><a href="#ontwerp">Ontwerp</a><a href="#plattegrond">Plattegrond</a><a href="#planten">Planten</a><a href="#aanbiedingen">Aanbiedingen</a><a href="#budget">Budget</a></nav></div></header>
+<main class="wrap">
+<h2 id="ontwerp">Zo wordt het</h2>
+<figure><img src="impressie.png" alt="Schets op schaal, gezien vanuit de openslaande deuren" loading="lazy"><figcaption>Schets op schaal, gezien vanuit de openslaande deuren</figcaption></figure>
+<div class="kpi"><div><b>17,4 m&sup2;</b><span>terras van eigen klinkers bij de openslaande deuren</span></div>
+<div><b>98</b><span>vaste planten, grassen en heesters</span></div><div><b>jun-okt</b><span>bloeit de border aan een stuk door</span></div>
+<div><b>&euro;&nbsp;17.243</b><span>verwachte kosten, incl. onvoorzien</span></div></div>
+
+<h2 id="plattegrond">Plattegrond met maten</h2>
+<div class="plan"><img src="plattegrond.svg" alt="Plattegrond van de tuin met maten in cm"></div>
+<div class="kaart" style="margin-top:14px"><ul>
+<li><b>Terras bij het huis, 580 x 300:</b> eigen klinkers, ruimte voor een eettafel voor zes. De openslaande deuren zitten links.</li>
+<li><b>Slingerpad, 100 breed:</b> van het terras links naar de overkapping rechts, eigen klinkers met aan beide kanten 15 cm cortenstaal.</li>
+<li><b>Border, 300 diep:</b> natuurlijke beplanting in wit, groen, paars en blauw, met een meerstammig krentenboompje.</li>
+<li><b>Gebouw achterin, 560 x 300:</b> op maat gebouwd en onder een dak. Links een dichte berging van 200 breed in zwart Zweeds rabat, rechts een overkapping van 360 breed in douglas met zwart staal. Onder de kap betontegels 60x60, de deur van de berging zit in de zijwand onder de overkapping.</li>
+</ul></div>
+
+<h2 id="planten">De planten en waarom</h2>
+<p>Natuurlijk en een beetje wild, in wit, groen, paars en blauw. Lang bloeien in de zomer (juni tot oktober), veel voor bijen en vlinders, alles winterhard tot minstens -20 graden en weinig werk: een keer per jaar in februari alles afknippen. Plant per soort in groepjes van 3 tot 9, door elkaar heen langs de randen, zodat het eruitziet alsof het vanzelf zo gegroeid is.</p>
+<div class="planten"><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="wit"></span><div><h3>Krentenboompje</h3><i>Amelanchier lamarckii, meerstammig 175-200 cm</i></div><span class="aantal">1x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m aan" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m" title="jul">j</span><span class="m" title="aug">a</span><span class="m" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Het enige boompje in de border. Witte bloesem in april voor de eerste bijen, in juni bessen voor de merels en in oktober oranjerood blad. Blijft klein en geeft lichte schaduw, precies goed voor een tuin van 5,8 m breed.</p>
+  <dl><dt>Hoogte</dt><dd>4-6 m</dd><dt>Plek</dt><dd>Links achterin, voor de berging.</dd><dt>Onderhoud</dt><dd>Niets. Hooguit een keer een tak weghalen die in de weg zit.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Krentenboompje%20Amelanchier" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="groen, later strokleur"></span><div><h3>Struisriet &#x27;Karl Foerster&#x27;</h3><i>Calamagrostis x acutiflora</i></div><span class="aantal">13x</span></div>
+  <div class="bloei"><span class="m aan" title="jan">j</span><span class="m aan" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m aan" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m aan" title="nov">n</span><span class="m aan" title="dec">d</span></div>
+  <p>De rechte, hoge sprieten geven het wilde plan rust en lijn, ook in de winter als de rijp erop ligt. Waait mooi mee in de wind.</p>
+  <dl><dt>Hoogte</dt><dd>150 cm</dd><dt>Plek</dt><dd>Langs de schuttingen en achterin, als achtergrond.</dd><dt>Onderhoud</dt><dd>In februari kort afknippen tot 10 cm.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Struisriet%20Calamagrostis" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="frisgroen"></span><div><h3>Herfstblauwgras</h3><i>Sesleria autumnalis</i></div><span class="aantal">9x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Een laag gras dat de gaten tussen de bloeiers vult, zodat onkruid geen kans krijgt. Bijna het hele jaar groen.</p>
+  <dl><dt>Hoogte</dt><dd>40 cm</dd><dt>Plek</dt><dd>Tussen de bloeiers, in het midden van de border.</dd><dt>Onderhoud</dt><dd>In maart oude sprieten eruit kammen met je handen.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Herfstblauwgras%20Sesleria" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="paars"></span><div><h3>IJzerhard</h3><i>Verbena bonariensis</i></div><span class="aantal">9x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Hoge, ijle stengels met paarse knopjes waar je doorheen kijkt. Een vlindermagneet, en hij zaait zichzelf uit: dat maakt het wild.</p>
+  <dl><dt>Hoogte</dt><dd>150 cm</dd><dt>Plek</dt><dd>Hier en daar door de border, ook vooraan: hij is doorzichtig.</dd><dt>Onderhoud</dt><dd>In maart afknippen. Zaailingen op de verkeerde plek eruit trekken.</dd></dl>
+  <a href="https://www.hornbach.nl/s/IJzerhard%20Verbena" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="lichtblauw"></span><div><h3>Reuzenlavendel</h3><i>Perovskia &#x27;Blue Spire&#x27;</i></div><span class="aantal">4x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Zilver blad en een wolk lichtblauwe bloemen van juli tot oktober. Ruikt naar salie, kan goed tegen droogte en volle zon. Bijen zijn er gek op.</p>
+  <dl><dt>Hoogte</dt><dd>100 cm</dd><dt>Plek</dt><dd>Rechts achter, in de volle zon.</dd><dt>Onderhoud</dt><dd>In april terugsnoeien tot 30 cm.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Reuzenlavendel%20Perovskia" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="blauwpaars"></span><div><h3>Dropplant &#x27;Blue Fortune&#x27;</h3><i>Agastache</i></div><span class="aantal">6x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Een van de beste bijenplanten die er is. De blauwpaarse aren ruiken naar anijs en bloeien maandenlang.</p>
+  <dl><dt>Hoogte</dt><dd>90 cm</dd><dt>Plek</dt><dd>In het midden van beide borders.</dd><dt>Onderhoud</dt><dd>In maart afknippen.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Dropplant%20Agastache" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="donkerpaars"></span><div><h3>Salie &#x27;Caradonna&#x27;</h3><i>Salvia nemorosa</i></div><span class="aantal">14x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m aan" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Rechtopstaande donkerpaarse aren op bijna zwarte stelen. Geeft kleur vanaf juni en bloeit opnieuw als je hem knipt.</p>
+  <dl><dt>Hoogte</dt><dd>50 cm</dd><dt>Plek</dt><dd>Vooraan en in het midden, in groepjes.</dd><dt>Onderhoud</dt><dd>Na de eerste bloei in juli terugknippen, dan bloeit hij in september nog een keer.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Salie%20Salvia" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="wit"></span><div><h3>Zonnehoed &#x27;White Swan&#x27;</h3><i>Echinacea purpurea</i></div><span class="aantal">10x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Witte bloemen met een oranje hart, het wit in het plan. Vlinders landen erop en in de winter eten vogels de zaden.</p>
+  <dl><dt>Hoogte</dt><dd>70 cm</dd><dt>Plek</dt><dd>In het midden, rechts en links.</dd><dt>Onderhoud</dt><dd>Laat de zaadhoofden in de winter staan, in maart afknippen.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Zonnehoed%20Echinacea" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="wit"></span><div><h3>Herfstanemoon &#x27;Honorine Jobert&#x27;</h3><i>Anemone x hybrida</i></div><span class="aantal">3x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Grote witte bloemen in het najaar, als de rest al uitbloeit. Groeit ook in de halfschaduw onder het boompje.</p>
+  <dl><dt>Hoogte</dt><dd>100 cm</dd><dt>Plek</dt><dd>Onder het krentenboompje.</dd><dt>Onderhoud</dt><dd>In maart afknippen. Breidt zich langzaam uit.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Herfstanemoon%20Anemone" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="lavendelblauw"></span><div><h3>Kattenkruid &#x27;Walker&#x27;s Low&#x27;</h3><i>Nepeta x faassenii</i></div><span class="aantal">10x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m aan" title="mei">m</span><span class="m aan" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Een zachte blauwe wolk langs het pad en het terras. Bloeit vanaf mei, ruikt lekker als je erlangs loopt en is onverwoestbaar.</p>
+  <dl><dt>Hoogte</dt><dd>40 cm</dd><dt>Plek</dt><dd>Vooraan langs het terras en het pad.</dd><dt>Onderhoud</dt><dd>In juli flink terugknippen voor een tweede bloei.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Kattenkruid%20Nepeta" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="violetblauw"></span><div><h3>Ooievaarsbek &#x27;Rozanne&#x27;</h3><i>Geranium</i></div><span class="aantal">6x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m aan" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>De langste bloeier van allemaal, van juni tot de eerste vorst. Kruipt tussen andere planten door en houdt de grond bedekt.</p>
+  <dl><dt>Hoogte</dt><dd>35 cm</dd><dt>Plek</dt><dd>Vooraan, bij het terras en onder het boompje.</dd><dt>Onderhoud</dt><dd>Niets, of in de herfst terugknippen.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Ooievaarsbek%20Geranium" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="wit met een zweem lila"></span><div><h3>Bergsteentijm</h3><i>Calamintha nepeta &#x27;Triumphator&#x27;</i></div><span class="aantal">10x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m aan" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Een luchtig wit wolkje met honderden kleine bloemetjes. Volgens kwekers een van de drukst bezochte bijenplanten.</p>
+  <dl><dt>Hoogte</dt><dd>40 cm</dd><dt>Plek</dt><dd>Vooraan langs de cortenstalen rand.</dd><dt>Onderhoud</dt><dd>In maart afknippen.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Bergsteentijm%20Calamintha" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="wit"></span><div><h3>Hortensia &#x27;Annabelle&#x27;</h3><i>Hydrangea arborescens</i></div><span class="aantal">1x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m aan" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m aan" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Grote witte bloemballen, een knipoog naar de jaren 30. Is in deze wilde mix het rustpunt achterin.</p>
+  <dl><dt>Hoogte</dt><dd>100 cm</dd><dt>Plek</dt><dd>Rechts achterin, bij de overkapping.</dd><dt>Onderhoud</dt><dd>In februari kort afknippen tot 20 cm.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Hortensia%20Hydrangea" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="wit"></span><div><h3>Sterjasmijn</h3><i>Trachelospermum jasminoides</i></div><span class="aantal">2x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m" title="apr">a</span><span class="m" title="mei">m</span><span class="m aan" title="jun">j</span><span class="m aan" title="jul">j</span><span class="m aan" title="aug">a</span><span class="m" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Wintergroene klimmer met witte, heerlijk geurende stervormige bloemen. Op een zonnige schutting bij het terras ruik je hem tijdens het eten.</p>
+  <dl><dt>Hoogte</dt><dd>tot 3 m</dd><dt>Plek</dt><dd>Tegen de schuttingen naast het terras.</dd><dt>Onderhoud</dt><dd>Een keer per jaar uitdunnen. Eerste winter de voet afdekken met blad.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Sterjasmijn%20Trachelospermum" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article><article class="plant">
+  <div class="kop"><span class="stip" data-kleur="paars en blauw"></span><div><h3>Bloembollen</h3><i>Allium &#x27;Purple Sensation&#x27; en Camassia</i></div><span class="aantal">100x</span></div>
+  <div class="bloei"><span class="m" title="jan">j</span><span class="m" title="feb">f</span><span class="m" title="mrt">m</span><span class="m aan" title="apr">a</span><span class="m aan" title="mei">m</span><span class="m" title="jun">j</span><span class="m" title="jul">j</span><span class="m" title="aug">a</span><span class="m" title="sep">s</span><span class="m" title="okt">o</span><span class="m" title="nov">n</span><span class="m" title="dec">d</span></div>
+  <p>Paarse bollen en blauwe trossen in april en mei, voordat de vaste planten opkomen. Zo bloeit de border al vroeg.</p>
+  <dl><dt>Hoogte</dt><dd>60-80 cm</dd><dt>Plek</dt><dd>Overal tussen de vaste planten.</dd><dt>Onderhoud</dt><dd>Niets, komen elk jaar terug. Planten in oktober.</dd></dl>
+  <a href="https://www.hornbach.nl/s/Bloembollen%20Allium" target="_blank" rel="noopener">Bekijk in de winkel &rarr;</a>
+</article></div>
+<p class="sub">Het paarse balkje laat zien in welke maanden een plant bloeit. Samen bloeit de border van april (bollen en boompje) tot de eerste vorst.</p>
+
+<h2 id="aanbiedingen">Aanbiedingen van deze week</h2>
+<p class="sub">Bijgewerkt op 25-12-2026. Elke maandag nieuwe prijzen.</p><div class="raster"><a class="aanbod" href="https://www.hornbach.nl/p/outdoor-life-overkapping-douglas-305x255-cm/12057815/" target="_blank" rel="noopener">
+  <span class="cat">Overkapping</span>
+  <b>Outdoor Life overkapping douglas 305 x 255 cm</b>
+  <span class="prijs">€ 1.199 <small>bij Hornbach</small></span>
+  <span class="waarom">Precies de maat uit je plan. Bij Gamma kost dezelfde maat € 1.499 zonder Voordeelpas.</span>
+  <span class="knop">Bekijk bij Hornbach &rarr;</span></a><a class="aanbod" href="https://www.gamma.nl/assortiment/tuinhuis-sara-vurenhout-onbehandeld-200-x-200-cm/p/B255752" target="_blank" rel="noopener">
+  <span class="cat">Schuurtje</span>
+  <b>Tuinhuis Sara vurenhout 200 x 200 cm</b>
+  <span class="prijs"><s>€ 1.379</s> € 1.103 <small>bij Gamma</small></span>
+  <span class="waarom">Met de gratis Gamma Voordeelpas. Zwart beitsen en het past bij de overkapping.</span>
+  <span class="knop">Bekijk bij Gamma &rarr;</span></a><a class="aanbod" href="https://www.gamma.nl/assortiment/terrastegel-beton-broadway-antraciet-60x60x4-7-cm/p/B504478" target="_blank" rel="noopener">
+  <span class="cat">Bestrating</span>
+  <b>Terrastegel beton Broadway antraciet 60x60</b>
+  <span class="prijs"><s>€ 29,95</s> € 19,47 per m² <small>bij Gamma</small></span>
+  <span class="waarom">Opruiming, op is op. Scheelt ongeveer € 170 op het terras.</span>
+  <span class="knop">Bekijk bij Gamma &rarr;</span></a><a class="aanbod" href="https://www.hornbach.nl/p/belissa-gazonrand-cortenstaal-15-cm-x-10-m/10705688/" target="_blank" rel="noopener">
+  <span class="cat">Cortenstaal</span>
+  <b>Belissa gazonrand cortenstaal 15 cm x 10 m</b>
+  <span class="prijs">€ 149 <small>bij Hornbach</small></span>
+  <span class="waarom">Op rol, dus makkelijk in de bochten van het slingerpad te leggen.</span>
+  <span class="knop">Bekijk bij Hornbach &rarr;</span></a><a class="aanbod" href="https://praxis.nl/tuin-terras-buitenleven/planten-bloemen-bomen/tuinplanten/vaste-planten/geranium-rozanne-40-stuks-ooievaarsbek-20-30cm-9cm/10412803" target="_blank" rel="noopener">
+  <span class="cat">Planten</span>
+  <b>Geranium &#x27;Rozanne&#x27;, 40 stuks in pot 9 cm</b>
+  <span class="prijs"><s>€ 238,95</s> € 164,95 <small>bij Praxis</small></span>
+  <span class="waarom">Ongeveer € 4 per plant. Bloeit van juni tot de vorst. De 15 extra kunnen onder de boompjes.</span>
+  <span class="knop">Bekijk bij Praxis &rarr;</span></a></div>
+
+<h2 id="budget">Budget</h2>
+<table><tr class="g"><td colspan="3">Gebouw achterin, op maat (berging + overkapping onder een dak)</td></tr><tr><td>Gebouw 560 x 300: berging 200 breed en overkapping 360 breed</td><td>Timmerman, op maat: douglas, zwart Zweeds rabat, zwart staal, fundering, plat dak, polycarbonaat opaal boven de kap. Richtprijs 9.000 tot 14.000</td><td class="r">&euro;&nbsp;11.500</td></tr><tr><td>Stroom naar het gebouw, hanglamp, 2 grondspots</td><td>Installateur</td><td class="r">&euro;&nbsp;600</td></tr><tr class="g"><td colspan="3">Bestrating</td></tr><tr><td>Klinkers voor terras (17,4 m²) en pad (4,5 m²)</td><td>Eigen voorraad</td><td class="r">&euro;&nbsp;0</td></tr><tr><td>Betontegels 60x60 antraciet onder de overkapping, 12 m²</td><td>Gamma <a href="https://www.gamma.nl/assortiment/betontegel-antraciet-60x60-cm-24-tegels-8-64-m2/p/B359869" target="_blank" rel="noopener">bekijk</a></td><td class="r">&euro;&nbsp;390</td></tr><tr><td>Cortenstaal kantopsluiting 15 cm, 2 rollen van 10 m</td><td>Hornbach <a href="https://www.hornbach.nl/p/belissa-gazonrand-cortenstaal-15-cm-x-10-m/10705688/" target="_blank" rel="noopener">bekijk</a></td><td class="r">&euro;&nbsp;298</td></tr><tr><td>Ophoog-, straat- en brekerzand, ca. 5 m³</td><td>Zandhandel in de buurt, met bezorging</td><td class="r">&euro;&nbsp;400</td></tr><tr><td>Leggen terras, pad en tegels, ca. 33 m²</td><td>Stratenmaker</td><td class="r">&euro;&nbsp;1.320</td></tr><tr><td>Oude tuin en tegels afvoeren, container 6 m³</td><td>Containerverhuur</td><td class="r">&euro;&nbsp;450</td></tr><tr class="g"><td colspan="3">Beplanting (zelf planten)</td></tr><tr><td>Compost en tuinaarde, ca. 1,5 m³</td><td>Tuincentrum of zandhandel</td><td class="r">&euro;&nbsp;150</td></tr><tr><td>Krentenboompje meerstammig 175-200 cm</td><td>Kwekerij</td><td class="r">&euro;&nbsp;120</td></tr><tr><td>Ca. 95 vaste planten en grassen in pot 9 cm, 1 hortensia, 2 sterjasmijnen</td><td>Praxis, Hornbach of kwekerij (zie planten)</td><td class="r">&euro;&nbsp;430</td></tr><tr><td>100 bloembollen (Allium en Camassia)</td><td>Najaar, tuincentrum</td><td class="r">&euro;&nbsp;35</td></tr><tr><td>Onvoorzien</td><td>10%</td><td class="r">&euro;&nbsp;1.550</td></tr><tr class="tot"><td>Totaal</td><td></td><td class="r">&euro;&nbsp;17.243</td></tr></table>
+<p class="sub">Schattingen op basis van prijzen van december 2026. Het gebouw op maat is een richtprijs: vraag drie offertes aan.</p>
+<footer>Deze pagina wordt elke maandag bijgewerkt. Laatste update: 25-12-2026.</footer>
+</main></body></html>
