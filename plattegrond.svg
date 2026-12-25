@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 894 860" width="894" height="860" font-family="Helvetica, Arial, sans-serif">
+<defs><pattern id="klinker" width="9" height="4.5" patternUnits="userSpaceOnUse"><rect width="9" height="4.5" fill="#a0523a"/><path d="M0 4.5H9M4.5 0V4.5" stroke="#83402c" stroke-width="0.6"/></pattern><pattern id="tegel" width="48.0" height="48.0" patternUnits="userSpaceOnUse" x="70" y="70"><rect width="48.0" height="48.0" fill="#a9a8a3" stroke="#8e8d88" stroke-width="0.8"/></pattern></defs>
+<rect width="894" height="860" fill="#faf7f0"/>
+<polygon points="70.0,550.0 534.0,550.0 534.0,310.0 70.0,310.0" fill="#56703f"/>
+<polygon points="70.0,790.0 534.0,790.0 534.0,550.0 70.0,550.0" fill="url(#klinker)"/>
+<polygon points="238.0,310.0 534.0,310.0 534.0,70.0 238.0,70.0" fill="url(#tegel)"/>
+<polygon points="70.0,310.0 78.0,310.0 78.0,70.0 70.0,70.0" fill="#9a9a94"/>
+<polygon points="126.1,554.0 126.1,554.0 126.1,554.0 125.8,554.0 125.5,554.0 125.0,554.0 124.4,554.0 124.0,554.0 123.6,554.0 123.3,551.4 123.4,545.8 123.9,539.8 124.8,533.3 126.4,526.5 128.4,520.4 130.1,516.0 131.6,512.2 133.3,507.9 135.3,503.3 137.7,498.4 140.3,493.1 143.4,487.7 146.9,482.1 150.9,476.5 155.4,470.8 160.5,465.2 166.1,459.7 172.3,454.4 179.1,449.2 186.6,444.3 194.4,439.9 202.4,436.0 210.4,432.3 218.6,428.8 226.8,425.4 235.0,422.2 243.1,419.1 251.1,416.1 258.7,413.1 266.0,410.2 272.7,407.4 278.8,404.7 284.5,402.0 290.7,399.0 297.2,395.8 303.6,392.7 309.8,389.7 315.7,386.8 321.4,383.9 326.7,381.2 331.6,378.5 336.1,376.0 339.9,373.6 343.2,371.4 345.7,369.5 347.5,368.0 348.5,367.0 348.9,366.6 349.0,366.4 349.0,366.3 349.1,366.1 349.2,365.7 349.4,364.8 349.6,363.5 349.7,361.7 349.8,359.4 349.9,356.6 349.9,353.3 349.9,349.5 349.9,345.2 350.0,341.4 350.0,339.0 349.9,336.8 349.7,334.1 349.3,331.0 348.8,327.6 348.2,324.1 347.5,320.4 346.8,316.8 346.0,313.2 345.2,309.6 344.5,306.2 343.8,306.0 343.1,306.0 342.6,306.0 421.4,306.0 421.7,306.0 422.0,306.0 422.6,306.0 423.4,306.0 424.2,306.0 425.1,306.0 426.0,306.0 426.9,309.9 427.8,315.0 428.6,320.2 429.2,325.7 429.7,331.4 430.0,337.3 430.0,342.6 429.9,346.3 429.9,349.5 429.9,353.3 429.9,357.6 429.8,362.4 429.5,367.7 428.9,373.5 428.0,379.7 426.5,386.4 424.3,393.3 421.3,400.5 417.5,407.6 412.9,414.5 407.5,421.0 401.7,426.8 395.7,432.0 389.6,436.5 383.4,440.7 377.1,444.6 370.7,448.3 364.3,451.8 357.8,455.2 351.3,458.4 344.9,461.6 338.5,464.7 332.1,467.8 325.9,470.8 319.5,474.0 312.1,477.5 304.1,481.0 296.0,484.4 287.9,487.6 279.8,490.7 271.8,493.8 264.0,496.8 256.5,499.7 249.4,502.6 242.8,505.4 236.9,508.1 231.9,510.6 227.9,512.9 224.9,514.8 222.5,516.6 220.3,518.5 218.3,520.5 216.6,522.4 214.9,524.5 213.5,526.6 212.1,528.8 210.8,531.1 209.5,533.6 208.2,536.3 207.0,539.1 205.8,542.1 204.5,545.2 203.6,547.6 203.4,548.2 203.4,548.1 203.4,548.4 203.3,549.1 203.3,550.2 203.4,551.6 203.5,553.2 203.8,554.0 204.1,554.0 204.4,554.0 204.9,554.0 205.3,554.0 205.8,554.0 205.9,554.0" fill="url(#klinker)"/>
+<polyline points="123.4,545.8 123.9,539.8 124.8,533.3 126.4,526.5 128.4,520.4 130.1,516.0 131.6,512.2 133.3,507.9 135.3,503.3 137.7,498.4 140.3,493.1 143.4,487.7 146.9,482.1 150.9,476.5 155.4,470.8 160.5,465.2 166.1,459.7 172.3,454.4 179.1,449.2 186.6,444.3 194.4,439.9 202.4,436.0 210.4,432.3 218.6,428.8 226.8,425.4 235.0,422.2 243.1,419.1 251.1,416.1 258.7,413.1 266.0,410.2 272.7,407.4 278.8,404.7 284.5,402.0 290.7,399.0 297.2,395.8 303.6,392.7 309.8,389.7 315.7,386.8 321.4,383.9 326.7,381.2 331.6,378.5 336.1,376.0 339.9,373.6 343.2,371.4 345.7,369.5 347.5,368.0 348.5,367.0 348.9,366.6 349.0,366.4 349.0,366.3 349.1,366.1 349.2,365.7 349.4,364.8 349.6,363.5 349.7,361.7 349.8,359.4 349.9,356.6 349.9,353.3 349.9,349.5 349.9,345.2 350.0,341.4 350.0,339.0 349.9,336.8 349.7,334.1 349.3,331.0 348.8,327.6 348.2,324.1 347.5,320.4 346.8,316.8 346.0,313.2" fill="none" stroke="#9b4a1c" stroke-width="3" stroke-linecap="round"/>
+<polyline points="203.3,549.1 203.4,548.4 203.4,548.1 203.4,548.2 203.6,547.6 204.5,545.2 205.8,542.1 207.0,539.1 208.2,536.3 209.5,533.6 210.8,531.1 212.1,528.8 213.5,526.6 214.9,524.5 216.6,522.4 218.3,520.5 220.3,518.5 222.5,516.6 224.9,514.8 227.9,512.9 231.9,510.6 236.9,508.1 242.8,505.4 249.4,502.6 256.5,499.7 264.0,496.8 271.8,493.8 279.8,490.7 287.9,487.6 296.0,484.4 304.1,481.0 312.1,477.5 319.5,474.0 325.9,470.8 332.1,467.8 338.5,464.7 344.9,461.6 351.3,458.4 357.8,455.2 364.3,451.8 370.7,448.3 377.1,444.6 383.4,440.7 389.6,436.5 395.7,432.0 401.7,426.8 407.5,421.0 412.9,414.5 417.5,407.6 421.3,400.5 424.3,393.3 426.5,386.4 428.0,379.7 428.9,373.5 429.5,367.7 429.8,362.4 429.9,357.6 429.9,353.3 429.9,349.5 429.9,346.3 430.0,342.6 430.0,337.3 429.7,331.4 429.2,325.7 428.6,320.2 427.8,315.0" fill="none" stroke="#9b4a1c" stroke-width="3" stroke-linecap="round"/>
+<polyline points="70.0,550.0 534.0,550.0" fill="none" stroke="#9b4a1c" stroke-width="3"/>
+<polyline points="238.0,310.0 534.0,310.0" fill="none" stroke="#9b4a1c" stroke-width="3"/>
+<circle cx="170.0" cy="366.0" r="60.0" fill="#7f9c55" opacity="0.45" stroke="#3d5a2a" stroke-dasharray="3 3"/>
+<circle cx="85.7" cy="528.2" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="234.1" cy="537.1" r="18.0" fill="#7a6fc4" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="264.8" cy="530.7" r="18.0" fill="#7a6fc4" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="299.3" cy="535.8" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="327.1" cy="536.7" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="362.2" cy="529.8" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="391.6" cy="527.8" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="418.9" cy="535.5" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="445.5" cy="535.5" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="480.6" cy="535.7" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="512.9" cy="527.9" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="96.1" cy="505.7" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="311.3" cy="502.8" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="340.2" cy="507.0" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="377.0" cy="509.7" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="402.2" cy="509.7" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="429.8" cy="510.5" r="18.0" fill="#8d8fd0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="467.7" cy="510.7" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="496.0" cy="504.6" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="85.8" cy="474.9" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="112.2" cy="476.7" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="361.1" cy="477.2" r="14.0" fill="#e6e4f2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="388.4" cy="479.1" r="14.0" fill="#8fa36a" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="417.4" cy="476.5" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="446.0" cy="483.5" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="483.7" cy="477.4" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="514.8" cy="483.2" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="95.8" cy="455.8" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="132.3" cy="451.3" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="403.8" cy="452.0" r="14.0" fill="#8fa36a" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="437.6" cy="456.0" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="468.0" cy="456.9" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="493.3" cy="449.6" r="16.0" fill="#5d5fb0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="89.0" cy="425.0" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="117.1" cy="424.2" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="149.3" cy="429.5" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="176.4" cy="431.3" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="448.1" cy="427.7" r="14.0" fill="#8fa36a" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="476.8" cy="425.2" r="16.0" fill="#5d5fb0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="507.2" cy="424.7" r="16.0" fill="#5d5fb0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="101.6" cy="396.4" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="126.9" cy="401.7" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="161.4" cy="400.9" r="14.0" fill="#6a4c9c" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="187.7" cy="395.6" r="16.0" fill="#7b55b5" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="224.1" cy="399.8" r="16.0" fill="#7b55b5" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="464.9" cy="400.0" r="14.0" fill="#8fa36a" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="494.6" cy="403.9" r="20.0" fill="#9fb3e0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="87.8" cy="374.5" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="116.6" cy="374.8" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="205.1" cy="375.9" r="16.0" fill="#7b55b5" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="239.6" cy="376.9" r="16.0" fill="#7b55b5" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="264.4" cy="374.4" r="16.0" fill="#7b55b5" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="300.1" cy="371.7" r="16.0" fill="#5d5fb0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="453.6" cy="378.0" r="14.0" fill="#8fa36a" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="482.9" cy="371.3" r="20.0" fill="#9fb3e0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="508.1" cy="371.9" r="20.0" fill="#9fb3e0" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="96.8" cy="351.2" r="18.0" fill="#ffffff" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="125.7" cy="348.3" r="18.0" fill="#ffffff" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="224.4" cy="347.1" r="18.0" fill="#7a6fc4" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="247.0" cy="351.9" r="18.0" fill="#7a6fc4" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="280.7" cy="349.9" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="312.5" cy="343.3" r="16.0" fill="#f4f1e6" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="462.2" cy="351.0" r="24.0" fill="#eef0e2" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="498.1" cy="349.8" r="18.0" fill="#d2bd7e" stroke="#00000040" stroke-width="0.6"/>
+<circle cx="170.0" cy="366.0" r="4" fill="#5a3b25"/>
+<polygon points="78.0,310.0 238.0,310.0 238.0,70.0 78.0,70.0" fill="#1d1d1d"/>
+<text x="158" y="186" fill="#fff" font-size="12" text-anchor="middle">Berging</text>
+<text x="158" y="201" fill="#ccc" font-size="10" text-anchor="middle">200 x 300</text>
+<line x1="238.0" y1="246.0" x2="238.0" y2="166.0" stroke="#e0c08a" stroke-width="4"/>
+<polygon points="238.0,310.0 526.0,310.0 526.0,70.0 238.0,70.0" fill="#c8915c" fill-opacity="0.15" stroke="#a87444" stroke-width="2" stroke-dasharray="7 4"/>
+<rect x="516.2" y="300.2" width="10" height="10" fill="#a87444" stroke="#1a1a1a"/>
+<rect x="516.2" y="69.8" width="10" height="10" fill="#a87444" stroke="#1a1a1a"/>
+<rect x="377.0" y="300.2" width="10" height="10" fill="#a87444" stroke="#1a1a1a"/>
+<text x="382" y="102" fill="#3a2a1a" font-size="12" text-anchor="middle">Overkapping 360 x 300</text>
+<text x="382" y="116" fill="#3a2a1a" font-size="10" text-anchor="middle">betontegels 60x60, deur berging in zijwand</text>
+<rect x="342" y="192" width="80" height="28" rx="3" fill="#ffffffcc" stroke="#555"/><text x="382" y="210" font-size="9" text-anchor="middle">lounge</text>
+<rect x="351" y="645" width="110" height="50" rx="4" fill="#ffffffcc" stroke="#555"/><text x="406" y="674" font-size="10" text-anchor="middle">eettafel 6 pers.</text>
+<text x="190" y="606" font-size="11" fill="#fff" text-anchor="middle">Terras eigen klinkers</text>
+<rect x="60" y="790" width="484" height="24" fill="#8c3f2c"/>
+<path d="M102.0,790.0 A64.0,64.0 0 0 1 166.0,726.0 L102.0,790.0" fill="#ffffff22" stroke="#444" stroke-dasharray="3 2"/>
+<path d="M230.0,790.0 A64.0,64.0 0 0 0 166.0,726.0 L230.0,790.0" fill="#ffffff22" stroke="#444" stroke-dasharray="3 2"/>
+<rect x="102.0" y="790.0" width="128.0" height="6" fill="#f2e6cc"/>
+<text x="166" y="808" fill="#fff" font-size="9" text-anchor="middle">openslaande deuren</text>
+<text x="392" y="806" fill="#fff" font-size="11" text-anchor="middle">achtergevel woning</text>
+<polygon points="70.0,790.0 534.0,790.0 534.0,70.0 70.0,70.0" fill="none" stroke="#222" stroke-width="2"/>
+<line x1="70.0" y1="30.0" x2="534.0" y2="30.0" stroke="#222" stroke-width="0.8"/><line x1="70.0" y1="26.0" x2="70.0" y2="34.0" stroke="#222"/><line x1="534.0" y1="26.0" x2="534.0" y2="34.0" stroke="#222"/><text x="302.0" y="25.0" font-size="11" text-anchor="middle" fill="#222">580</text>
+<line x1="78.0" y1="55.6" x2="238.0" y2="55.6" stroke="#222" stroke-width="0.8"/><line x1="78.0" y1="51.6" x2="78.0" y2="59.6" stroke="#222"/><line x1="238.0" y1="51.6" x2="238.0" y2="59.6" stroke="#222"/><text x="158.0" y="50.6" font-size="11" text-anchor="middle" fill="#222">200</text>
+<line x1="238.0" y1="55.6" x2="526.0" y2="55.6" stroke="#222" stroke-width="0.8"/><line x1="238.0" y1="51.6" x2="238.0" y2="59.6" stroke="#222"/><line x1="526.0" y1="51.6" x2="526.0" y2="59.6" stroke="#222"/><text x="382.0" y="50.6" font-size="11" text-anchor="middle" fill="#222">360</text>
+<line x1="548.0" y1="790.0" x2="548.0" y2="550.0" stroke="#222" stroke-width="0.8"/><line x1="544.0" y1="790.0" x2="552.0" y2="790.0" stroke="#222"/><line x1="544.0" y1="550.0" x2="552.0" y2="550.0" stroke="#222"/><text x="555.0" y="674.0" font-size="11" fill="#222">300 terras</text>
+<line x1="548.0" y1="550.0" x2="548.0" y2="310.0" stroke="#222" stroke-width="0.8"/><line x1="544.0" y1="550.0" x2="552.0" y2="550.0" stroke="#222"/><line x1="544.0" y1="310.0" x2="552.0" y2="310.0" stroke="#222"/><text x="555.0" y="434.0" font-size="11" fill="#222">300 border</text>
+<line x1="548.0" y1="310.0" x2="548.0" y2="70.0" stroke="#222" stroke-width="0.8"/><line x1="544.0" y1="310.0" x2="552.0" y2="310.0" stroke="#222"/><line x1="544.0" y1="70.0" x2="552.0" y2="70.0" stroke="#222"/><text x="555.0" y="194.0" font-size="11" fill="#222">300 gebouw</text>
+<line x1="633.0" y1="790.0" x2="633.0" y2="70.0" stroke="#222" stroke-width="0.8"/><line x1="629.0" y1="790.0" x2="637.0" y2="790.0" stroke="#222"/><line x1="629.0" y1="70.0" x2="637.0" y2="70.0" stroke="#222"/><text x="640.0" y="434.0" font-size="11" fill="#222">900</text>
+<polyline points="284.5,402.0 319.5,474.0" fill="none" stroke="#fff" stroke-width="1.2"/>
+<text x="308" y="428" font-size="10" fill="#fff">pad 100</text>
+<text x="70" y="840" font-size="10" fill="#555">Maten in cm. Positie deuren indicatief, graag nameten.</text>
+<text x="674.0" y="74" font-size="13" font-weight="bold">Legenda</text>
+<rect x="674.0" y="84" width="13" height="13" fill="url(#klinker)" stroke="#0003"/><text x="693.0" y="95" font-size="10">Eigen klinkers (terras en pad)</text>
+<rect x="674.0" y="103" width="13" height="13" fill="#9b4a1c" stroke="#0003"/><text x="693.0" y="114" font-size="10">Cortenstaal rand 15 cm</text>
+<rect x="674.0" y="122" width="13" height="13" fill="#a9a8a3" stroke="#0003"/><text x="693.0" y="133" font-size="10">Betontegels 60x60</text>
+<rect x="674.0" y="141" width="13" height="13" fill="#1d1d1d" stroke="#0003"/><text x="693.0" y="152" font-size="10">Berging, zwart Zweeds rabat</text>
+<rect x="674.0" y="160" width="13" height="13" fill="#7f9c55" stroke="#0003"/><text x="693.0" y="171" font-size="10">Krentenboompje (1)</text>
+<rect x="674.0" y="179" width="13" height="13" fill="#6a4c9c" stroke="#0003"/><text x="693.0" y="190" font-size="10">Salie 'Caradonna' (14)</text>
+<rect x="674.0" y="198" width="13" height="13" fill="#d2bd7e" stroke="#0003"/><text x="693.0" y="209" font-size="10">Struisriet 'Karl Foerster' (13)</text>
+<rect x="674.0" y="217" width="13" height="13" fill="#8d8fd0" stroke="#0003"/><text x="693.0" y="228" font-size="10">Kattenkruid 'Walker's Low' (10)</text>
+<rect x="674.0" y="236" width="13" height="13" fill="#e6e4f2" stroke="#0003"/><text x="693.0" y="247" font-size="10">Bergsteentijm (Calamintha) (10)</text>
+<rect x="674.0" y="255" width="13" height="13" fill="#f4f1e6" stroke="#0003"/><text x="693.0" y="266" font-size="10">Zonnehoed 'White Swan' (10)</text>
+<rect x="674.0" y="274" width="13" height="13" fill="#8fa36a" stroke="#0003"/><text x="693.0" y="285" font-size="10">Herfstblauwgras (Sesleria) (9)</text>
+<rect x="674.0" y="293" width="13" height="13" fill="#7b55b5" stroke="#0003"/><text x="693.0" y="304" font-size="10">IJzerhard (Verbena bonariensis) (9)</text>
+<rect x="674.0" y="312" width="13" height="13" fill="#7a6fc4" stroke="#0003"/><text x="693.0" y="323" font-size="10">Ooievaarsbek 'Rozanne' (6)</text>
+<rect x="674.0" y="331" width="13" height="13" fill="#5d5fb0" stroke="#0003"/><text x="693.0" y="342" font-size="10">Dropplant 'Blue Fortune' (6)</text>
+<rect x="674.0" y="350" width="13" height="13" fill="#9fb3e0" stroke="#0003"/><text x="693.0" y="361" font-size="10">Reuzenlavendel (Perovskia) (4)</text>
+<rect x="674.0" y="369" width="13" height="13" fill="#ffffff" stroke="#0003"/><text x="693.0" y="380" font-size="10">Herfstanemoon 'Honorine Jobert' (3)</text>
+<rect x="674.0" y="388" width="13" height="13" fill="#eef0e2" stroke="#0003"/><text x="693.0" y="399" font-size="10">Hortensia 'Annabelle' (1)</text>
+</svg>
